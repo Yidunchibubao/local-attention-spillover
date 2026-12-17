@@ -1,0 +1,12 @@
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+threadpoolctl==3.6.0
+torch==2.7.1
+matplotlib==3.10.8
+transformers==4.57.6
+tokenizers==0.22.2
+safetensors==0.7.0
+reportlab
+pypdfium2
+Pillow

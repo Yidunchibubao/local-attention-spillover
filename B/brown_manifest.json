@@ -1,0 +1,46 @@
+[
+  {
+    "attributes": {
+      "name": "brown_X.csv",
+      "extra": {
+        "hashes": {
+          "sha256": "e0c2d5f7c6c19af360f916898f872e458692249f86803597da105c3e7da18fed"
+        }
+      }
+    },
+    "url": "https://osf.io/download/wzgdq/"
+  },
+  {
+    "attributes": {
+      "name": "brown_y_dev.csv",
+      "extra": {
+        "hashes": {
+          "sha256": "7835b6cf3b7520e1ab8c5a70531ed3f117e207d71016a6b5d3a81ff1670967a9"
+        }
+      }
+    },
+    "url": "https://osf.io/download/qw937/"
+  },
+  {
+    "attributes": {
+      "name": "brown_y_test.csv",
+      "extra": {
+        "hashes": {
+          "sha256": "ae30a715f33e8cab48fb9b56617df308c7dce601685f64b022d073e2f37efff9"
+        }
+      }
+    },
+    "url": "https://osf.io/download/bu7p4/"
+  },
+  {
+    "attributes": {
+      "name": "brown_y_train.csv",
+      "extra": {
+        "hashes": {
+          "sha256": "b4b46916df00eff31aab95a3afb93acb7a69b17c18cdbd8307a490137cd2f506"
+        }
+      }
+    },
+    "url": "https://osf.io/download/5ufts/"
+  }
+]
