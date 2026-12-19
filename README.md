@@ -1,4 +1,4 @@
-# Reading time and memory
+# Local Attention and Spillover in Reading-Time Prediction
 
 Does giving nearby words more weight help GPT-2 predict how long people spend reading a word? This project compares fixed windows, stochastic forgetting and a distance penalty in self-attention.
 
